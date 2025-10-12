@@ -1,12 +1,24 @@
-# React + Vite
+# PassX Password Manager 🔐
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**PassX** is a **responsive React.js password manager** designed to securely store your passwords. The app features a **dark theme UI**, smooth user experience, and persistent storage using **local storage**. An advanced version with **MongoDB** was also created for backend integration (not deployed).
 
-Currently, two official plugins are available:
+![PassX Screenshot](assets/ss6.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features ✨
+- **Add, edit, and delete passwords** securely  
+- **Persistent storage** using local storage  
+- Sleek **dark theme UI/UX**  
+- **Responsive design** for desktop and mobile  
+- Advanced **MongoDB version** for backend data management (not deployed)
 
-## Expanding the ESLint configuration
+## Tech Stack 🛠️
+- **React.js** – Frontend framework for building interactive UI  
+- **HTML5 & CSS3** – Structure and styling  
+- **JavaScript** – Application logic and local storage management  
+- **MongoDB** – Backend data storage (advanced version)  
+- **Dark Theme** – Modern UI/UX design  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## How to Run 🚀
+1. Clone the repository:  
+   ```bash
+   git clone https://github.com/ATULJHAgh/PassX.git
